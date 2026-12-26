@@ -1,513 +1,444 @@
 <!DOCTYPE html>
 <html lang="bn">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>নুরানি নামাজ শিক্ষা - পূর্ণাঙ্গ অল-ইন-ওয়ান ইসলামিক অ্যাপ</title>
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        :root {
-            --primary: #0F1F11;
-            --secondary: #1B5E20;
-            --accent: #F1C40F;
-            --gold: #D4AC0D;
-            --bg: #0F170F;
-            --card-bg: #1A291C;
-            --text-color: #E8F5E9;
-        }
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#073d2b">
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Hind Siliguri', sans-serif;
-        }
+  <title>নুরানি নামাজ শিক্ষা | সহজে নামাজ শিখুন</title>
 
-        html {
-            scroll-behavior: smooth;
-        }
+  <meta name="description" content="নুরানি নামাজ শিক্ষা একটি ইসলামিক শিক্ষামূলক অ্যাপ। সহজভাবে নামাজ, দোয়া ও প্রয়োজনীয় ইসলামিক বিষয় শিখুন।">
 
-        body {
-            background-color: var(--bg);
-            color: var(--text-color);
-            line-height: 1.6;
-        }
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Noto Sans Bengali", Arial, sans-serif;
+    }
 
-        /* Navbar */
-        .navbar {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.2rem 8%;
-            background-color: var(--primary);
-            border-bottom: 2px solid var(--gold);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
+    body {
+      background: #f5f8f3;
+      color: #183b2d;
+      line-height: 1.8;
+    }
 
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--accent);
-            text-decoration: none;
-        }
+    header {
+      background: #073d2b;
+      color: white;
+      padding: 15px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
 
-        .logo i {
-            font-size: 1.8rem;
-            color: var(--gold);
-        }
+    .logo {
+      font-size: 21px;
+      font-weight: bold;
+      color: #f5d477;
+    }
 
-        .nav-links {
-            display: flex;
-            gap: 1.5rem;
-            align-items: center;
-        }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 16px;
+      font-size: 14px;
+    }
 
-        .nav-links a {
-            color: #C8E6C9;
-            text-decoration: none;
-            font-weight: 600;
-            transition: 0.3s;
-        }
+    nav a:hover {
+      color: #f5d477;
+    }
 
-        .nav-links a:hover {
-            color: var(--accent);
-        }
+    .hero {
+      background: linear-gradient(135deg, #073d2b, #116b48);
+      color: white;
+      text-align: center;
+      padding: 75px 20px;
+    }
 
-        .nav-btn {
-            background: linear-gradient(135deg, var(--gold), #B7950B);
-            color: #000 !important;
-            padding: 0.6rem 1.4rem;
-            border-radius: 25px;
-            text-decoration: none;
-            font-weight: 700;
-            transition: 0.3s;
-        }
+    .hero .symbol {
+      font-size: 55px;
+      color: #f5d477;
+      margin-bottom: 12px;
+    }
 
-        .nav-btn:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 4px 15px rgba(212, 172, 13, 0.4);
-        }
+    .hero h1 {
+      font-size: 34px;
+      color: #f5d477;
+      margin-bottom: 12px;
+    }
 
-        /* Hero Section */
-        .hero {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            padding: 4rem 8%;
-            min-height: 80vh;
-            background: radial-gradient(circle at center, #1B5E20 0%, #0F1F11 100%);
-            flex-wrap: wrap;
-            gap: 2rem;
-        }
+    .hero p {
+      max-width: 650px;
+      margin: auto;
+      font-size: 16px;
+    }
 
-        .hero-content {
-            flex: 1;
-            min-width: 300px;
-        }
+    .btn {
+      display: inline-block;
+      background: #e9c45e;
+      color: #073d2b;
+      padding: 12px 28px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 25px;
+      border: none;
+      cursor: pointer;
+    }
 
-        .badge {
-            background-color: rgba(241, 196, 15, 0.2);
-            color: var(--accent);
-            padding: 0.4rem 1rem;
-            border-radius: 20px;
-            border: 1px solid var(--gold);
-            display: inline-block;
-            margin-bottom: 1rem;
-            font-size: 0.9rem;
-            font-weight: 600;
-        }
+    .btn:hover {
+      background: #ffdf83;
+    }
 
-        .hero-content h1 {
-            font-size: 3rem;
-            color: #FFF;
-            margin-bottom: 1rem;
-            line-height: 1.2;
-        }
+    .section {
+      padding: 55px 7%;
+      text-align: center;
+    }
 
-        .hero-content p {
-            font-size: 1.2rem;
-            color: #C8E6C9;
-            margin-bottom: 2rem;
-        }
+    .section h2 {
+      color: #075537;
+      font-size: 27px;
+      margin-bottom: 12px;
+    }
 
-        .download-btns {
-            display: flex;
-            gap: 1rem;
-            flex-wrap: wrap;
-        }
+    .section-intro {
+      max-width: 650px;
+      margin: 0 auto 30px;
+      color: #607267;
+    }
 
-        .btn-download {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            background-color: var(--card-bg);
-            border: 2px solid var(--gold);
-            color: #FFF;
-            padding: 0.8rem 1.6rem;
-            border-radius: 12px;
-            text-decoration: none;
-            font-size: 1.1rem;
-            font-weight: 600;
-            transition: 0.3s;
-            cursor: pointer;
-        }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 20px;
+      margin-top: 30px;
+    }
 
-        .btn-download:hover {
-            background-color: var(--gold);
-            color: #000;
-        }
+    .feature {
+      background: white;
+      padding: 25px 18px;
+      border-radius: 15px;
+      box-shadow: 0 4px 15px #0000000d;
+      border-bottom: 3px solid #d9b84f;
+    }
 
-        .hero-image {
-            flex: 1;
-            min-width: 280px;
-            text-align: center;
-        }
+    .feature .icon {
+      font-size: 35px;
+      margin-bottom: 10px;
+    }
 
-        .mockup-card {
-            background: linear-gradient(145deg, #1B5E20, #0F1F11);
-            border: 3px solid var(--gold);
-            border-radius: 35px;
-            padding: 2rem;
-            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
-            display: inline-block;
-            max-width: 320px;
-            width: 100%;
-        }
+    .feature h3 {
+      color: #075537;
+      margin-bottom: 8px;
+    }
 
-        .mockup-header {
-            font-size: 1.8rem;
-            color: var(--accent);
-            margin-bottom: 1rem;
-            font-weight: 700;
-        }
+    .download-section {
+      background: #e8f2e9;
+    }
 
-        .mockup-features {
-            text-align: left;
-            margin-top: 1rem;
-        }
+    .privacy {
+      display: none;
+      min-height: 70vh;
+      padding: 45px 7%;
+      max-width: 950px;
+      margin: auto;
+    }
 
-        .mockup-item {
-            padding: 0.6rem;
-            background: rgba(0, 0, 0, 0.3);
-            margin-bottom: 8px;
-            border-radius: 8px;
-            border-left: 3px solid var(--accent);
-            font-size: 0.95rem;
-            cursor: pointer;
-            transition: 0.2s;
-        }
+    .privacy h1 {
+      color: #075537;
+      text-align: center;
+      margin-bottom: 25px;
+    }
 
-        .mockup-item:hover {
-            background: rgba(241, 196, 15, 0.2);
-        }
+    .privacy h2 {
+      font-size: 19px;
+      color: #075537;
+      margin: 22px 0 8px;
+    }
 
-        /* Features Section */
-        .features {
-            padding: 5rem 8%;
-            text-align: center;
-        }
+    .privacy p {
+      margin-bottom: 10px;
+      color: #43594c;
+    }
 
-        .section-title {
-            font-size: 2.2rem;
-            color: var(--accent);
-            margin-bottom: 0.5rem;
-        }
+    .privacy ul {
+      padding-left: 25px;
+      color: #43594c;
+    }
 
-        .section-subtitle {
-            color: #A5D6A7;
-            margin-bottom: 3rem;
-            font-size: 1.1rem;
-        }
+    footer {
+      background: #073d2b;
+      color: white;
+      text-align: center;
+      padding: 28px 15px;
+    }
 
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 2rem;
-        }
+    footer a {
+      color: #f5d477;
+      text-decoration: none;
+      margin: 0 8px;
+    }
 
-        .feature-card {
-            background-color: var(--card-bg);
-            border: 1px solid rgba(212, 172, 13, 0.3);
-            border-radius: 16px;
-            padding: 2rem;
-            transition: 0.3s;
-            text-align: left;
-            cursor: pointer;
-        }
+    .back-button {
+      margin-top: 25px;
+      display: inline-block;
+      background: #073d2b;
+      color: white;
+      padding: 9px 22px;
+      border-radius: 25px;
+      text-decoration: none;
+      cursor: pointer;
+    }
 
-        .feature-card:hover {
-            transform: translateY(-5px);
-            border-color: var(--gold);
-            box-shadow: 0 10px 25px rgba(27, 94, 32, 0.5);
-        }
+    @media(max-width: 600px) {
+      header {
+        justify-content: center;
+        text-align: center;
+      }
 
-        .icon-box {
-            width: 50px;
-            height: 50px;
-            background-color: var(--secondary);
-            border-radius: 12px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 1.5rem;
-            color: var(--accent);
-            margin-bottom: 1.2rem;
-            border: 1px solid var(--gold);
-        }
+      nav a {
+        margin: 5px 8px;
+      }
 
-        .feature-card h3 {
-            font-size: 1.3rem;
-            color: #FFF;
-            margin-bottom: 0.5rem;
-        }
+      .hero {
+        padding: 55px 18px;
+      }
 
-        .feature-card p {
-            color: #B0BEC5;
-            font-size: 0.95rem;
-        }
+      .hero h1 {
+        font-size: 27px;
+      }
 
-        /* Modal Popup */
-        .modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.85);
-            z-index: 2000;
-            justify-content: center;
-            align-items: center;
-            padding: 1rem;
-        }
-
-        .modal-content {
-            background: linear-gradient(145deg, #1A291C, #0F1F11);
-            border: 2px solid var(--gold);
-            border-radius: 20px;
-            padding: 2.5rem;
-            max-width: 500px;
-            width: 100%;
-            color: #FFF;
-            position: relative;
-            text-align: left;
-            animation: fadeIn 0.3s ease;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: scale(0.9); }
-            to { opacity: 1; transform: scale(1); }
-        }
-
-        .close-btn {
-            position: absolute;
-            top: 15px;
-            right: 20px;
-            font-size: 1.8rem;
-            color: var(--gold);
-            cursor: pointer;
-        }
-
-        .modal-title {
-            color: var(--accent);
-            font-size: 1.6rem;
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .modal-desc {
-            font-size: 1.05rem;
-            line-height: 1.8;
-            color: #E8F5E9;
-            margin-bottom: 1.5rem;
-        }
-
-        /* Footer */
-        footer {
-            background-color: var(--primary);
-            text-align: center;
-            padding: 2rem;
-            border-top: 1px solid var(--gold);
-            color: #81C784;
-            font-size: 0.95rem;
-        }
-
-        @media (max-width: 768px) {
-            .hero-content h1 {
-                font-size: 2.2rem;
-            }
-            .hero {
-                padding: 2rem 5%;
-            }
-            .nav-links {
-                display: none;
-            }
-        }
-    </style>
+      .section h2 {
+        font-size: 23px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-    <!-- Navbar -->
-    <nav class="navbar">
-        <a href="#" class="logo">
-            <i class="fa-solid fa-mosque"></i>
-            <span>নুরানি নামাজ শিক্ষা</span>
-        </a>
-        <div class="nav-links">
-            <a href="#home">হোম</a>
-            <a href="#features">ফিচারসমূহ</a>
-            <a href="#download">ডাউনলোড</a>
-        </div>
-        <a href="#download" class="nav-btn"><i class="fa-solid fa-download"></i> ফ্রি ডাউনলোড</a>
-    </nav>
+<header>
+  <div class="logo">☪ নুরানি নামাজ শিক্ষা</div>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <span class="badge">✨ ২৭টি ফিচার সমৃদ্ধ অল-ইন-ওয়ান ইসলামিক অ্যাপ</span>
-            <h1>খাঁটি ও সহজ ইসলামিক নির্দেশিকা অ্যাপ</h1>
-            <p>চিত্রসহ ৫ ওয়াক্ত নামাজ শিক্ষা, সঠিক সময়সূচি ও আজান এলার্ম, ৩০ পারা কুরআন অডিও, ১৫,০০০+ সহীহ হাদিস, ইসলামিক এআই সহকারী, আমল ট্র্যাকার ও পরিবেশ ওয়ালপেপার ক্যাটালগসহ সবকিছু এখন একটি অ্যাপেই!</p>
-            <div class="download-btns" id="download">
-                <button onclick="openModal('APK ডাউনলোড', 'নুরানি নামাজ শিক্ষা অ্যাপের অফিসিয়াল ফাইল প্রস্তুত রয়েছে। আপনার মোবাইলে সরাসরি APK ইনস্টল করে উপভোগ করুন।', 'https://github.com/mmearaz22-jpg/-')" class="btn-download">
-                    <i class="fa-brands fa-android" style="font-size: 1.8rem; color: #4CAF50;"></i>
-                    <span style="display:block">
-                        <small style="display:block; font-size: 0.8rem; color: #AAA;">সরাসরি ইনস্টল করুন</small>
-                        <span>APK ডাউনলোড করুন</span>
-                    </span>
-                </button>
+  <nav>
+    <a href="#" onclick="showHome(); return false;">হোম</a>
+    <a href="#features" onclick="showHome();">ফিচার</a>
+    <a href="#download" onclick="showHome();">ডাউনলোড</a>
+    <a href="#" onclick="showPrivacy(); return false;">Privacy Policy</a>
+  </nav>
+</header>
 
-                <button onclick="openModal('গুগল প্লে স্টোর', 'গুগল প্লে স্টোরে অ্যাপটি রিলিজের প্রক্রিয়া চলছে। শীঘ্রই সরাসরি গুগল প্লে স্টোর থেকে ডাউনলোড করতে পারবেন ইনশাআল্লাহ।', '')" class="btn-download">
-                    <i class="fa-brands fa-google-play" style="font-size: 1.8rem; color: #F1C40F;"></i>
-                    <span style="display:block">
-                        <small style="display:block; font-size: 0.8rem; color: #AAA;">গুগল প্লে স্টোর</small>
-                        <span>Play Store</span>
-                    </span>
-                </button>
-            </div>
-        </div>
-        <div class="hero-image">
-            <div class="mockup-card">
-                <div class="mockup-header">🕌 নুরানি নামাজ শিক্ষা</div>
-                <div class="mockup-features">
-                    <div class="mockup-item" onclick="openModal('চিত্রসহ ৫ ওয়াক্ত নামাজ শিক্ষা', 'ফজর, যোহর, আসর, মাগরিব, এশা ও বিতর নামাজের রাকাআত সংখ্যা, নিয়ত ও ধাপে ধাপে ছবির মাধ্যমে সঠিক নিয়মাবলী।')">📖 চিত্রসহ ৫ ওয়াক্ত নামাজের নিয়ম</div>
-                    <div class="mockup-item" onclick="openModal('জেলাভিত্তিক সময়সূচি ও আজান এলার্ম', 'ঢাকা, চট্টগ্রাম, সিলেট সহ বাংলাদেশের ৬৪ জেলার পাঁচ ওয়াক্ত নামাজের নির্ভুল সময়সূচি ও আজান এলার্ম।')">⏱️ জেলাভিত্তিক নামাজের সময়সূচি</div>
-                    <div class="mockup-item" onclick="openModal('ইসলামিক এআই সহকারী (AI Assistant)', 'কুরআন ও সহীহ সুন্নাহর আলোকে আপনার যেকোনো দ্বীনি সওয়াল-জওয়াবের সঠিক উত্তর প্রদানকারী এআই চ্যাটবট।')">✨ শক্তিশালী ইসলামিক এআই সহকারী</div>
-                    <div class="mockup-item" onclick="openModal('৩০ পারা কুরআন অডিও', 'পবিত্র কুরআনুল কারীমের ৩০ পারার উচ্চমানের অডিও ও ভিডিও তেলাওয়াত এবং আয়াত বাই আয়াত বাংলা অনুবাদ।')">🎧 ৩০ পারা কুরআন অডিও তেলাওয়াত</div>
-                    <div class="mockup-item" onclick="openModal('১৫,০০০+ সহীহ হাদিস ক্যাটালগ', 'সহীহ বুখারী (৭,৫৬৩) ও সহীহ মুসলিমের (৭,৫৪৭) এবং ৪০ হাদিসে নববী এর পূর্ণাঙ্গ ক্যাটালগ।')">📚 ১৫,০০০+ সহীহ হাদিস ক্যাটালগ</div>
-                </div>
-            </div>
-        </div>
-    </section>
+<main id="homePage">
 
-    <!-- Features Grid -->
-    <section class="features" id="features">
-        <h2 class="section-title">অ্যাপের প্রধান ফিচারসমূহ</h2>
-        <p class="section-subtitle">যেকোনো কার্ডে ক্লিক করে বিস্তারিত জেনে নিন</p>
+  <section class="hero">
+    <div class="symbol">☪</div>
+    <h1>নুরানি নামাজ শিক্ষা</h1>
 
-        <div class="grid">
-            <div class="feature-card" onclick="openModal('চিত্রসহ নামাজ শিক্ষা', 'ফজর, যোহর, আসর, মাগরিব, এশা ও বিতর নামাজের রাকাআত সংখ্যা, নিয়ত ও ধাপে ধাপে সঠিক নিয়ম।')">
-                <div class="icon-box"><i class="fa-solid fa-kaaba"></i></div>
-                <h3>চিত্রসহ নামাজ শিক্ষা</h3>
-                <p>ফজর, যোহর, আসর, মাগরিব, এশা ও বিতর নামাজের রাকাআত সংখ্যা, নিয়ত ও ধাপে ধাপে সঠিক নিয়ম।</p>
-            </div>
+    <p>
+      শুদ্ধভাবে নামাজ শেখার সহজ একটি ইসলামিক শিক্ষামূলক উদ্যোগ।
+      নামাজের নিয়ম, দোয়া ও প্রয়োজনীয় বিষয়গুলো জানুন সহজভাবে।
+    </p>
 
-            <div class="feature-card" onclick="openModal('ওয়াক্তের সময়সূচি ও আজান এলার্ম', 'জেলাভিত্তিক নামাজের সময়সূচি, সেহরি-ইফতারের সময় এবং আজান এলার্ম নোটিফিকেশন।')">
-                <div class="icon-box"><i class="fa-solid fa-clock"></i></div>
-                <h3>ওয়াক্তের সময়সূচি ও আজান</h3>
-                <p>জেলাভিত্তিক নামাজের সময়সূচি, সেহরি-ইফতারের সময় এবং আজান এলার্ম নোটিফিকেশন।</p>
-            </div>
+    <a class="btn" href="#download">📱 অ্যাপ ডাউনলোড</a>
+  </section>
 
-            <div class="feature-card" onclick="openModal('ইসলামিক এআই সহকারী (AI Assistant)', 'কুরআন ও সহীহ সুন্নাহর আলোকে আপনার যেকোনো দ্বীনি প্রশ্নের তাৎক্ষণিক সঠিক উত্তর প্রদানকারী এআই সহকারী।')">
-                <div class="icon-box"><i class="fa-solid fa-robot"></i></div>
-                <h3>ইসলামিক এআই সহকারী (AI)</h3>
-                <p>কুরআন ও সহীহ সুন্নাহর আলোকে আপনার যেকোনো দ্বীনি প্রশ্নের তাৎক্ষণিক উত্তর প্রদানকারী AI।</p>
-            </div>
+  <section class="section">
+    <h2>আমাদের অ্যাপ সম্পর্কে</h2>
 
-            <div class="feature-card" onclick="openModal('৩০ পারা কুরআন অডিও', 'পবিত্র কুরআনুল কারীমের ৩০ পারার উচ্চমানের অডিও ও ভিডিও তেলাওয়াত এবং আয়াত বাই আয়াত অনুবাদ।')">
-                <div class="icon-box"><i class="fa-solid fa-headphones"></i></div>
-                <h3>৩০ পারা কুরআন অডিও</h3>
-                <p>পবিত্র কুরআনুল কারীমের ৩০ পারার উচ্চমানের অডিও ও ভিডিও তেলাওয়াত।</p>
-            </div>
+    <p class="section-intro">
+      নুরানি নামাজ শিক্ষা অ্যাপের উদ্দেশ্য হলো
+      নামাজ ও প্রয়োজনীয় ইসলামিক বিষয়গুলো সহজভাবে
+      সবার কাছে পৌঁছে দেওয়া।
+    </p>
+  </section>
 
-            <div class="feature-card" onclick="openModal('১৫,০০০+ সহীহ হাদিস ক্যাটালগ', 'সহীহ বুখারী (৭,৫৬৩) ও সহীহ মুসলিমের (৭,৫৪৭) এবং ৪০ হাদিসে নববী এর পূর্ণাঙ্গ ক্যাটালগ।')">
-                <div class="icon-box"><i class="fa-solid fa-book-quran"></i></div>
-                <h3>সহীহ হাদিস ক্যাটালগ</h3>
-                <p>সহীহ বুখারী (৭,৫৬৩) ও সহীহ মুসলিমের (৭,৫৪৭) অধ্যায়ভিত্তিক পূর্ণাঙ্গ ডাটাবেজ।</p>
-            </div>
+  <section class="section" id="features">
+    <h2>অ্যাপের ফিচারসমূহ</h2>
 
-            <div class="feature-card" onclick="openModal('৪০ রাব্বানা ও মাসনুন দোয়া', 'কুরআনের ৪০ রাব্বানা দোয়া, ৫ কালিমা এবং ৩৪টি প্রাত্যহিক গুরুত্বপূর্ণ অজিফা ও জিকির।')">
-                <div class="icon-box"><i class="fa-solid fa-hands-praying"></i></div>
-                <h3>৪০ রাব্বানা ও মাসনুন দোয়া</h3>
-                <p>কুরআনের ৪০ রাব্বানা দোয়া, ৫ কালিমা এবং ৩৪টি প্রাত্যহিক গুরুত্বপূর্ণ অজিফা ও জিকির।</p>
-            </div>
+    <p class="section-intro">
+      প্রয়োজনীয় ইসলামিক শিক্ষার বিষয়গুলো এক জায়গায়।
+    </p>
 
-            <div class="feature-card" onclick="openModal('আমল ও কাযা ট্র্যাকার', 'দৈনন্দিন ইবাদতের প্রোগ্রেস চেকলিস্ট এবং ছুটে যাওয়া কাযা নামাজের ডিজিটাল প্লাস/মাইনাস কাউন্টার।')">
-                <div class="icon-box"><i class="fa-solid fa-list-check"></i></div>
-                <h3>আমল ও কাযা ট্র্যাকার</h3>
-                <p>দৈনন্দিন ইবাদতের প্রোগ্রেস চেকলিস্ট এবং ছুটে যাওয়া কাযা নামাজের ডিজিটাল কাউন্টার।</p>
-            </div>
+    <div class="features">
 
-            <div class="feature-card" onclick="openModal('কিবলা কম্পাস সেন্সর', 'মোবাইলের হার্ডওয়্যার সেন্সরের মাধ্যমে কা\'বা ঘরের নির্ভুল দিক নির্ণয়।')">
-                <div class="icon-box"><i class="fa-solid fa-compass"></i></div>
-                <h3>কিবলা কম্পাস সেন্সর</h3>
-                <p>মোবাইলের হার্ডওয়্যার সেন্সরের মাধ্যমে কা'বা ঘরের নির্ভুল দিক নির্ণয়।</p>
-            </div>
+      <div class="feature">
+        <div class="icon">🕌</div>
+        <h3>পাঁচ ওয়াক্ত নামাজ</h3>
+        <p>পাঁচ ওয়াক্ত নামাজের নিয়ম ও পদ্ধতি জানুন।</p>
+      </div>
 
-            <div class="feature-card" onclick="openModal('ওয়ালপেপার কার্ড জেনারেটর', 'আয়াত ও হাদিস প্রাকৃতিক ওয়ালপেপার থিমে রূপান্তর করে গ্যালারিতে ছবি ডাউনলোড ও সামাজিক মাধ্যমে শেয়ারিং।')">
-                <div class="icon-box"><i class="fa-solid fa-image"></i></div>
-                <h3>ওয়ালপেপার কার্ড জেনারেটর</h3>
-                <p>আয়াত ও হাদিস প্রাকৃতিক ওয়ালপেপার থিমে রূপান্তর করে গ্যালারিতে ছবি ডাউনলোড ও শেয়ারিং।</p>
-            </div>
-        </div>
-    </section>
+      <div class="feature">
+        <div class="icon">🤲</div>
+        <h3>নামাজের দোয়া</h3>
+        <p>নামাজে পড়ার প্রয়োজনীয় দোয়া ও তাসবিহ শিখুন।</p>
+      </div>
 
-    <!-- Modal Popup Box -->
-    <div class="modal" id="infoModal">
-        <div class="modal-content">
-            <span class="close-btn" onclick="closeModal()">&times;</span>
-            <div class="modal-title" id="modalTitle">
-                <i class="fa-solid fa-circle-info"></i>
-                <span>ফিচার ডিটেইলস</span>
-            </div>
-            <div class="modal-desc" id="modalDesc">
-                এখানে বিস্তারিত তথ্য দেখাবে।
-            </div>
-            <button onclick="closeModal()" class="nav-btn" style="border:none; cursor:pointer; width:100%; text-align:center;">বন্ধ করুন</button>
-        </div>
+      <div class="feature">
+        <div class="icon">📖</div>
+        <h3>সূরা শিক্ষা</h3>
+        <p>নামাজে পড়ার জন্য প্রয়োজনীয় সূরা সম্পর্কে জানুন।</p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">📿</div>
+        <h3>তাসবিহ</h3>
+        <p>প্রয়োজনীয় তাসবিহ ও জিকির সম্পর্কে জানুন।</p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">📚</div>
+        <h3>মাসআলা শিক্ষা</h3>
+        <p>নামাজ সম্পর্কিত প্রয়োজনীয় মাসআলা শিখুন।</p>
+      </div>
+
+      <div class="feature">
+        <div class="icon">🌙</div>
+        <h3>ইসলামিক শিক্ষা</h3>
+        <p>দৈনন্দিন জীবনের প্রয়োজনীয় ইসলামিক বিষয় জানুন।</p>
+      </div>
+
     </div>
+  </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>© ২০২৫ নুরানি নামাজ শিক্ষা অ্যাপ। সর্বস্বত্ব সংরক্ষিত।</p>
-        <p style="margin-top: 5px; font-size: 0.85rem; color: #A5D6A7;">একটি সহজ, সুন্দর ও খাঁটি ইসলামিক গাইডলাইন অ্যাপ।</p>
-    </footer>
+  <section class="section download-section" id="download">
+    <h2>আজই ডাউনলোড করুন</h2>
 
-    <script>
-        function openModal(title, desc, link) {
-            document.getElementById('modalTitle').innerHTML = '<i class="fa-solid fa-mosque"></i> ' + title;
-            document.getElementById('modalDesc').innerText = desc;
-            document.getElementById('infoModal').style.display = 'flex';
-        }
+    <p class="section-intro">
+      আপনার মোবাইলে নুরানি নামাজ শিক্ষা অ্যাপটি ব্যবহার করুন।
+    </p>
 
-        function closeModal() {
-            document.getElementById('infoModal').style.display = 'none';
-        }
+    <a class="btn"
+       href="https://github.com/mmearaz22-jpg/-/releases/latest"
+       target="_blank"
+       rel="noopener">
+      ⬇ Download APK
+    </a>
 
-        // Close modal when clicking outside
-        window.onclick = function(event) {
-            var modal = document.getElementById('infoModal');
-            if (event.target == modal) {
-                modal.style.display = "none";
-            }
-        }
-    </script>
+    <p style="margin-top:15px;font-size:13px;color:#607267;">
+      ডাউনলোড করতে GitHub Release-এ APK ফাইল প্রকাশিত থাকতে হবে।
+    </p>
+  </section>
+
+  <section class="section">
+    <h2>যোগাযোগ</h2>
+    <p>আপনার মতামত ও পরামর্শ আমাদের জানান।</p>
+
+    <a class="btn" href="mailto:mmearaz22@gmail.com">
+      ✉ ইমেইল করুন
+    </a>
+  </section>
+
+</main>
+
+<!-- PRIVACY POLICY -->
+
+<section class="privacy" id="privacyPage">
+
+  <h1>Privacy Policy</h1>
+
+  <p>
+    <strong>নুরানি নামাজ শিক্ষা</strong> অ্যাপের ব্যবহারকারীদের
+    গোপনীয়তাকে আমরা গুরুত্ব দিই। এই Privacy Policy-তে
+    অ্যাপের তথ্য ব্যবহারের বিষয়গুলো ব্যাখ্যা করা হয়েছে।
+  </p>
+
+  <h2>১. ব্যক্তিগত তথ্য সংগ্রহ</h2>
+  <p>
+    বর্তমানে অ্যাপটি ব্যবহারকারীর নাম, ফোন নম্বর,
+    ইমেইল ঠিকানা বা ব্যক্তিগত পরিচয়সংক্রান্ত তথ্য
+    সংগ্রহ করার জন্য তৈরি করা হয়নি।
+  </p>
+
+  <h2>২. তৃতীয় পক্ষের সেবা</h2>
+  <p>
+    বর্তমানে অ্যাপে Firebase, Google Analytics,
+    বিজ্ঞাপন নেটওয়ার্ক বা AI সেবা ব্যবহার করা হয় না।
+    ভবিষ্যতে কোনো সেবা যুক্ত করা হলে এই নীতিমালা
+    প্রয়োজন অনুযায়ী আপডেট করা হবে।
+  </p>
+
+  <h2>৩. তথ্য সংরক্ষণ ও শেয়ার</h2>
+  <p>
+    অ্যাপের মাধ্যমে ব্যক্তিগত তথ্য সংগ্রহ বা তৃতীয়
+    পক্ষের কাছে বিক্রি করার কোনো ব্যবস্থা রাখা হয়নি।
+    অ্যাপের কোনো নতুন ফিচারে তথ্য সংরক্ষণ বা আদান-প্রদান
+    যুক্ত হলে এই নীতিমালা সংশোধন করা হবে।
+  </p>
+
+  <h2>৪. শিশুদের গোপনীয়তা</h2>
+  <p>
+    এই অ্যাপটি ইসলামিক শিক্ষামূলক উদ্দেশ্যে তৈরি।
+    শিশুদের ব্যক্তিগত তথ্য সংগ্রহ করার উদ্দেশ্য নেই।
+  </p>
+
+  <h2>৫. নীতিমালার পরিবর্তন</h2>
+  <p>
+    অ্যাপের ফিচার বা কার্যক্রম পরিবর্তিত হলে
+    এই Privacy Policy-ও প্রয়োজন অনুযায়ী আপডেট করা হতে পারে।
+  </p>
+
+  <h2>৬. যোগাযোগ</h2>
+  <p>
+    Privacy Policy সম্পর্কে কোনো প্রশ্ন বা পরামর্শ থাকলে
+    আমাদের ইমেইল করতে পারেন:
+  </p>
+
+  <p>
+    <strong>Email:</strong>
+    <a href="mailto:mmearaz22@gmail.com">
+      mmearaz22@gmail.com
+    </a>
+  </p>
+
+  <p><strong>সর্বশেষ আপডেট:</strong> ২৭ ডিসেম্বর ২০২৬</p>
+
+  <a class="back-button" href="#" onclick="showHome(); return false;">
+    ← হোম পেজে ফিরে যান
+  </a>
+
+</section>
+
+<footer>
+  <p>© <span id="year"></span> নুরানি নামাজ শিক্ষা</p>
+
+  <p style="margin-top:10px;">
+    <a href="#" onclick="showHome(); return false;">Home</a>
+    |
+    <a href="#" onclick="showPrivacy(); return false;">Privacy Policy</a>
+    |
+    <a href="mailto:mmearaz22@gmail.com">Contact Us</a>
+  </p>
+
+  <p style="margin-top:12px;font-size:13px;color:#d6e5dc;">
+    সুন্দর জীবন গড়তে শিখুন শুদ্ধভাবে নামাজ।
+  </p>
+</footer>
+
+<script>
+  function showPrivacy() {
+    document.getElementById("homePage").style.display = "none";
+    document.getElementById("privacyPage").style.display = "block";
+    window.scrollTo(0, 0);
+    history.replaceState(null, "", "#privacy");
+  }
+
+  function showHome() {
+    document.getElementById("homePage").style.display = "block";
+    document.getElementById("privacyPage").style.display = "none";
+    window.scrollTo(0, 0);
+    history.replaceState(null, "", location.pathname);
+  }
+
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+  if (location.hash === "#privacy") {
+    showPrivacy();
+  }
+</script>
+
 </body>
 </html>
